@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root { font-family: 'DM Sans', sans-serif; color: #20352a; background: #f7f8f3; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button { font: inherit; cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .58; }
+.landing { min-height: 100vh; color: #fff; background: #173f2b; }
+.landing-nav, .shop-header { height: 76px; padding: 0 6%; display: flex; align-items: center; justify-content: space-between; background: #173f2b; color: white; }
+.brand-mark, .brand-button { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 700; letter-spacing: .2px; }
+.brand-button { border: 0; background: transparent; color: inherit; padding: 0; }
+.nav-actions { display: flex; align-items: center; gap: 22px; }
+.nav-link, .cart-nav { border: 0; color: inherit; background: transparent; font-weight: 600; }
+.cart-nav { border: 1px solid #c9dec8; border-radius: 30px; padding: 10px 17px; }
+.hero { min-height: 690px; display: flex; align-items: center; padding: 70px 9%; background-image: linear-gradient(90deg, rgba(9,36,23,.88), rgba(9,36,23,.45), rgba(9,36,23,.12)), url('https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=2000&q=85'); background-position: center; background-size: cover; }
+.hero-panel { max-width: 570px; }
+.eyebrow { color: #9ac49a; font-size: .76rem; font-weight: 700; letter-spacing: 2.4px; }
+.hero h1, .shop-intro h1, .about-card h1, .cart-content h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1.05; margin: 12px 0 20px; }
+.hero-copy { max-width: 500px; font-size: 1.12rem; line-height: 1.8; color: #edf4eb; }
+.primary-button, .small-primary { border: 0; border-radius: 7px; background: #d8e8bd; color: #173f2b; font-weight: 700; padding: 14px 24px; transition: .2s; }
+.primary-button:hover, .small-primary:hover { background: #c4dba1; transform: translateY(-1px); }
+.hero-about { margin-left: 20px; border: 0; background: transparent; color: white; font-weight: 600; }
+.site-footer { padding: 22px; text-align: center; color: #dce9dc; background: #102f20; }
+.shop-page, .cart-page, .content-page { min-height: 100vh; background: #f7f8f3; }
+.shop-intro { padding: 58px 7% 35px; text-align: center; }
+.shop-intro h1, .cart-content h1, .about-card h1 { color: #173f2b; font-size: clamp(2.3rem, 4vw, 3.6rem); }
+.shop-intro p:last-child { color: #68766b; }
+.plant-category { padding: 20px 7% 40px; }
+.plant-category h2 { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: #214a32; border-bottom: 1px solid #dce5d9; padding-bottom: 12px; }
+.plant-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.plant-card { overflow: hidden; background: white; border-radius: 12px; box-shadow: 0 5px 22px rgba(25,55,35,.08); }
+.plant-card img { display: block; width: 100%; height: 220px; object-fit: cover; }
+.plant-info { padding: 18px; }
+.plant-info h3, .cart-product h3 { margin: 0 0 8px; color: #214a32; }
+.plant-info p { min-height: 44px; margin: 0 0 18px; color: #68766b; font-size: .92rem; line-height: 1.5; }
+.plant-buy-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.plant-buy-row strong { font-size: 1.1rem; }
+.small-primary { padding: 10px 13px; font-size: .86rem; }
+.cart-heading { font-weight: 600; }
+.cart-content { padding: 38px 7% 70px; }
+.cart-content h1 { margin-top: 22px; }
+.text-button { border: 0; background: transparent; color: #326443; font-weight: 700; padding: 0; }
+.empty-cart { text-align: center; padding: 55px 20px; background: white; border-radius: 12px; }
+.empty-icon { font-size: 3.4rem; }
+.empty-cart h2 { font-family: 'Playfair Display', serif; color: #214a32; }
+.empty-cart p { color: #68766b; margin-bottom: 25px; }
+.cart-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(260px, .8fr); gap: 30px; align-items: start; }
+.cart-list, .order-summary { background: white; border-radius: 12px; padding: 20px; box-shadow: 0 5px 22px rgba(25,55,35,.06); }
+.cart-row { display: grid; grid-template-columns: 100px minmax(120px, 1fr) auto auto; gap: 18px; align-items: center; padding: 14px 0; border-bottom: 1px solid #edf0e9; }
+.cart-row:last-child { border-bottom: 0; }
+.cart-row img { width: 100px; height: 90px; object-fit: cover; border-radius: 8px; }
+.cart-product p { color: #68766b; margin: 0 0 8px; font-size: .9rem; }
+.remove-button { border: 0; padding: 0; color: #a34b42; background: transparent; font-size: .86rem; }
+.quantity-control { display: flex; align-items: center; gap: 12px; }
+.quantity-control button { width: 29px; height: 29px; border: 1px solid #cbd8c8; border-radius: 50%; background: white; color: #214a32; font-size: 1.1rem; }
+.line-total { min-width: 65px; text-align: right; }
+.order-summary h2 { margin-top: 0; font-family: 'Playfair Display', serif; color: #214a32; }
+.order-summary p { display: flex; justify-content: space-between; color: #68766b; }
+.order-summary p strong { color: #20352a; }
+.order-summary .shipping-note { display: block; padding: 12px 0; border-top: 1px solid #edf0e9; font-size: .85rem; }
+.checkout-button, .outline-button { width: 100%; margin-top: 10px; }
+.outline-button { padding: 13px; border: 1px solid #326443; border-radius: 7px; background: white; color: #326443; font-weight: 700; }
+.content-page { padding: 45px 7%; }
+.about-card { max-width: 850px; margin: 35px auto; padding: clamp(25px, 5vw, 55px); border-radius: 14px; background: white; box-shadow: 0 5px 22px rgba(25,55,35,.07); }
+.about-card h1 { margin-bottom: 25px; }
+.about-card p:not(.eyebrow) { color: #58675c; font-size: 1.06rem; line-height: 1.9; }
+@media (max-width: 800px) { .plant-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cart-layout { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .landing-nav, .shop-header { padding: 0 5%; height: 68px; } .brand-mark, .brand-button { font-size: 1.05rem; } .nav-actions { gap: 10px; } .nav-link { font-size: .86rem; } .cart-nav { padding: 8px 10px; font-size: .82rem; } .hero { min-height: 620px; padding: 50px 7%; } .hero-about { display: block; margin: 18px 0 0; } .plant-grid { grid-template-columns: 1fr; } .plant-category { padding-left: 5%; padding-right: 5%; } .cart-content { padding-left: 5%; padding-right: 5%; } .cart-row { grid-template-columns: 72px 1fr; gap: 12px; } .cart-row img { width: 72px; height: 72px; } .quantity-control { grid-column: 2; } .line-total { grid-column: 2; text-align: left; } }
